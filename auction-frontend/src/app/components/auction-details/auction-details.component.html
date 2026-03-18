@@ -1,0 +1,30 @@
+<div class="auction-container">
+  @if (auction(); as item) {
+    <h2>{{ item.title }}</h2>
+    
+    <div class="price-box">
+      <span>מחיר נוכחי:</span>
+      <strong>{{ item.currentPrice }}</strong> </div>
+
+    @if (item.status === 'Open') {
+      <div class="bid-actions">
+        <input type="number" 
+               [ngModel]="bidAmount()" 
+               (ngModelChange)="bidAmount.set($event)" 
+               [min]="item.currentPrice + 1">
+        
+        <button (click)="placeBid()" 
+                [disabled]="bidAmount() <= item.currentPrice">
+          הגש הצעת מחיר
+        </button>
+      </div>
+    } @else {
+      <div class="closed-message">
+        🚨 המכירה נסגרה! לא ניתן להגיש הצעות נוספות. [cite: 39, 54]
+      </div>
+    }
+
+  } @else {
+    <p>טוען נתוני מכירה...</p>
+  }
+</div>
