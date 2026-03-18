@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D48FEA7-C978-4F9B-B3A1-A5D161E63253}|auction.Api\\auction.Api.csproj|y:\\groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D48FEA7-C978-4F9B-B3A1-A5D161E63253}|auction.Api\\auction.Api.csproj|solutionrelative:auction.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D48FEA7-C978-4F9B-B3A1-A5D161E63253}|auction.Api\\auction.Api.csproj|y:\\groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.api\\auctionhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D48FEA7-C978-4F9B-B3A1-A5D161E63253}|auction.Api\\auction.Api.csproj|solutionrelative:auction.api\\auctionhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E2FA09-A8B0-48E7-BB42-18EB740D2FEC}|auction.Core\\auction.Core.csproj|y:\\groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.core\\hubs\\auctionhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E2FA09-A8B0-48E7-BB42-18EB740D2FEC}|auction.Core\\auction.Core.csproj|solutionrelative:auction.core\\hubs\\auctionhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4211B82-38F9-4D96-A86E-491566EF747E}|auction.Service\\auction.Service.csproj|y:\\groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.service\\auctionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4211B82-38F9-4D96-A86E-491566EF747E}|auction.Service\\auction.Service.csproj|solutionrelative:auction.service\\auctionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E2FA09-A8B0-48E7-BB42-18EB740D2FEC}|auction.Core\\auction.Core.csproj|y:\\groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.core\\auction.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{91E2FA09-A8B0-48E7-BB42-18EB740D2FEC}|auction.Core\\auction.Core.csproj|solutionrelative:auction.core\\auction.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EE06474-7E74-482B-ABB2-5ECFCA6B1FEB}|auction.Data\\auction.Data.csproj|y:\\groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EE06474-7E74-482B-ABB2-5ECFCA6B1FEB}|auction.Data\\auction.Data.csproj|solutionrelative:auction.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D48FEA7-C978-4F9B-B3A1-A5D161E63253}|auction.Api\\auction.Api.csproj|y:\\groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3D48FEA7-C978-4F9B-B3A1-A5D161E63253}|auction.Api\\auction.Api.csproj|solutionrelative:auction.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D48FEA7-C978-4F9B-B3A1-A5D161E63253}|auction.Api\\auction.Api.csproj|y:\\groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.api\\controllers\\auctionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D48FEA7-C978-4F9B-B3A1-A5D161E63253}|auction.Api\\auction.Api.csproj|solutionrelative:auction.api\\controllers\\auctionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E2FA09-A8B0-48E7-BB42-18EB740D2FEC}|auction.Core\\auction.Core.csproj|y:\\groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.core\\services\\iauctionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E2FA09-A8B0-48E7-BB42-18EB740D2FEC}|auction.Core\\auction.Core.csproj|solutionrelative:auction.core\\services\\iauctionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E2FA09-A8B0-48E7-BB42-18EB740D2FEC}|auction.Core\\auction.Core.csproj|y:\\groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.core\\entities\\auction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E2FA09-A8B0-48E7-BB42-18EB740D2FEC}|auction.Core\\auction.Core.csproj|solutionrelative:auction.core\\entities\\auction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91E2FA09-A8B0-48E7-BB42-18EB740D2FEC}|auction.Core\\auction.Core.csproj|y:\\groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.core\\entities\\bid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91E2FA09-A8B0-48E7-BB42-18EB740D2FEC}|auction.Core\\auction.Core.csproj|solutionrelative:auction.core\\entities\\bid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D48FEA7-C978-4F9B-B3A1-A5D161E63253}|auction.Api\\auction.Api.csproj|y:\\groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3D48FEA7-C978-4F9B-B3A1-A5D161E63253}|auction.Api\\auction.Api.csproj|solutionrelative:auction.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuctionHub.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Core\\Hubs\\AuctionHub.cs",
+              "RelativeDocumentMoniker": "auction.Core\\Hubs\\AuctionHub.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Core\\Hubs\\AuctionHub.cs",
+              "RelativeToolTip": "auction.Core\\Hubs\\AuctionHub.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T12:19:32.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuctionHub.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Api\\AuctionHub.cs",
+              "RelativeDocumentMoniker": "auction.Api\\AuctionHub.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Api\\AuctionHub.cs",
+              "RelativeToolTip": "auction.Api\\AuctionHub.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADIAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T11:11:37.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuctionService.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Service\\AuctionService.cs",
+              "RelativeDocumentMoniker": "auction.Service\\AuctionService.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Service\\AuctionService.cs",
+              "RelativeToolTip": "auction.Service\\AuctionService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAD8AAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:32:23.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "auction.Data\\AppDbContext.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Data\\AppDbContext.cs",
+              "RelativeToolTip": "auction.Data\\AppDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:19:37.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Api\\Program.cs",
+              "RelativeDocumentMoniker": "auction.Api\\Program.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Api\\Program.cs",
+              "RelativeToolTip": "auction.Api\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T08:57:53.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAuctionService.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Core\\Services\\IAuctionService.cs",
+              "RelativeDocumentMoniker": "auction.Core\\Services\\IAuctionService.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Core\\Services\\IAuctionService.cs",
+              "RelativeToolTip": "auction.Core\\Services\\IAuctionService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T08:56:10.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Bid.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Core\\Entities\\Bid.cs",
+              "RelativeDocumentMoniker": "auction.Core\\Entities\\Bid.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Core\\Entities\\Bid.cs",
+              "RelativeToolTip": "auction.Core\\Entities\\Bid.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T08:54:19.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Auction.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Core\\Entities\\Auction.cs",
+              "RelativeDocumentMoniker": "auction.Core\\Entities\\Auction.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Core\\Entities\\Auction.cs",
+              "RelativeToolTip": "auction.Core\\Entities\\Auction.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAxAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T08:53:49.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "auction.Api\\appsettings.json",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Api\\appsettings.json",
+              "RelativeToolTip": "auction.Api\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-18T09:35:44.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuctionsController.cs",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Api\\Controllers\\AuctionsController.cs",
+              "RelativeDocumentMoniker": "auction.Api\\Controllers\\AuctionsController.cs",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Api\\Controllers\\AuctionsController.cs",
+              "RelativeToolTip": "auction.Api\\Controllers\\AuctionsController.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAgwCMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T09:43:40.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "auction.Core.csproj",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Core\\auction.Core.csproj",
+              "RelativeDocumentMoniker": "auction.Core\\auction.Core.csproj",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Core\\auction.Core.csproj",
+              "RelativeToolTip": "auction.Core\\auction.Core.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-18T08:53:29.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "auction.Api\\appsettings.Development.json",
+              "ToolTip": "Y:\\Groups\\group_3\\\u05E8\u05D9\u05D1\u05E7\u05D9 \u05D6\u05D9\u05E6\u05DE\u05DF\\sqlink\\sqlink project\\auction\\auction.Api\\appsettings.Development.json",
+              "RelativeToolTip": "auction.Api\\appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-18T09:11:12.675Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

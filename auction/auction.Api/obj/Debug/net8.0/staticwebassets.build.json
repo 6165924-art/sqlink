@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "6cqk4pfZuubJlipdDIO3V5H21ldDSj/8NlfR8/omenI=",
+  "Source": "auction.Api",
+  "BasePath": "_content/auction.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

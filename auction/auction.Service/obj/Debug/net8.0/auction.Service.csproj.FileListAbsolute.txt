@@ -1,0 +1,17 @@
+C:\Users\hitmachut\source\repos\auction\auction.Service\bin\Debug\net8.0\auction.Service.deps.json
+C:\Users\hitmachut\source\repos\auction\auction.Service\bin\Debug\net8.0\auction.Service.dll
+C:\Users\hitmachut\source\repos\auction\auction.Service\bin\Debug\net8.0\auction.Service.pdb
+C:\Users\hitmachut\source\repos\auction\auction.Service\obj\Debug\net8.0\auction.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hitmachut\source\repos\auction\auction.Service\obj\Debug\net8.0\auction.Service.AssemblyInfoInputs.cache
+C:\Users\hitmachut\source\repos\auction\auction.Service\obj\Debug\net8.0\auction.Service.AssemblyInfo.cs
+C:\Users\hitmachut\source\repos\auction\auction.Service\obj\Debug\net8.0\auction.Service.csproj.CoreCompileInputs.cache
+C:\Users\hitmachut\source\repos\auction\auction.Service\obj\Debug\net8.0\auction.Service.dll
+C:\Users\hitmachut\source\repos\auction\auction.Service\obj\Debug\net8.0\refint\auction.Service.dll
+C:\Users\hitmachut\source\repos\auction\auction.Service\obj\Debug\net8.0\auction.Service.pdb
+C:\Users\hitmachut\source\repos\auction\auction.Service\obj\Debug\net8.0\ref\auction.Service.dll
+C:\Users\hitmachut\source\repos\auction\auction.Service\bin\Debug\net8.0\auction.Core.dll
+C:\Users\hitmachut\source\repos\auction\auction.Service\bin\Debug\net8.0\auction.Data.dll
+C:\Users\hitmachut\source\repos\auction\auction.Service\bin\Debug\net8.0\auction.Core.pdb
+C:\Users\hitmachut\source\repos\auction\auction.Service\bin\Debug\net8.0\auction.Data.pdb
+C:\Users\hitmachut\source\repos\auction\auction.Service\obj\Debug\net8.0\auction.Service.csproj.AssemblyReference.cache
+C:\Users\hitmachut\source\repos\auction\auction.Service\obj\Debug\net8.0\auction..C117C349.Up2Date

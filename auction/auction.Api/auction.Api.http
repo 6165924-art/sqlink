@@ -1,0 +1,6 @@
+@auction.Api_HostAddress = http://localhost:5265
+
+GET {{auction.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

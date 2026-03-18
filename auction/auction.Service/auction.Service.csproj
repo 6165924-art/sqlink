@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\auction.Core\auction.Core.csproj" />
+    <ProjectReference Include="..\auction.Data\auction.Data.csproj" />
+    <ProjectReference Include="..\auction.Api\auction.Api.csproj" />
+  </ItemGroup>
+
+</Project>

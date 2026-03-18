@@ -1,0 +1,17 @@
+C:\Users\hitmachut\source\repos\auction\auction.Data\bin\Debug\net8.0\auction.Data.deps.json
+C:\Users\hitmachut\source\repos\auction\auction.Data\bin\Debug\net8.0\auction.Data.dll
+C:\Users\hitmachut\source\repos\auction\auction.Data\bin\Debug\net8.0\auction.Data.pdb
+C:\Users\hitmachut\source\repos\auction\auction.Data\bin\Debug\net8.0\auction.Core.dll
+C:\Users\hitmachut\source\repos\auction\auction.Data\bin\Debug\net8.0\auction.Core.pdb
+C:\Users\hitmachut\source\repos\auction\auction.Data\obj\Debug\net8.0\auction.Data.csproj.AssemblyReference.cache
+C:\Users\hitmachut\source\repos\auction\auction.Data\obj\Debug\net8.0\auction.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hitmachut\source\repos\auction\auction.Data\obj\Debug\net8.0\auction.Data.AssemblyInfoInputs.cache
+C:\Users\hitmachut\source\repos\auction\auction.Data\obj\Debug\net8.0\auction.Data.AssemblyInfo.cs
+C:\Users\hitmachut\source\repos\auction\auction.Data\obj\Debug\net8.0\auction.Data.csproj.CoreCompileInputs.cache
+C:\Users\hitmachut\source\repos\auction\auction.Data\obj\Debug\net8.0\auction..57C096D0.Up2Date
+C:\Users\hitmachut\source\repos\auction\auction.Data\obj\Debug\net8.0\auction.Data.dll
+C:\Users\hitmachut\source\repos\auction\auction.Data\obj\Debug\net8.0\refint\auction.Data.dll
+C:\Users\hitmachut\source\repos\auction\auction.Data\obj\Debug\net8.0\auction.Data.pdb
+C:\Users\hitmachut\source\repos\auction\auction.Data\obj\Debug\net8.0\ref\auction.Data.dll
+C:\Users\hitmachut\source\repos\auction\auction.Data\bin\Debug\net8.0\auction.Data.runtimeconfig.json
+C:\Users\hitmachut\source\repos\auction\auction.Data\obj\Debug\net8.0\auction.Data.genruntimeconfig.cache
